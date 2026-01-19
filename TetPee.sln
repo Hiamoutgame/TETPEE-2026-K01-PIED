@@ -2,6 +2,10 @@
 Microsoft Visual Studio Solution File, Format Version 12.00
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TetPee.Api", "TetPee.Api\TetPee.Api.csproj", "{BE75D9FC-C73A-4FE5-9566-712AA8A17B80}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TetPee.Service", "TetPee.Service\TetPee.Service.csproj", "{90DB8397-62F7-4041-A69C-9B2FB2B9539D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TetPee.Repository", "TetPee.Repository\TetPee.Repository.csproj", "{815BEE5D-4463-4239-9D83-DBC49FF1D689}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -12,5 +16,13 @@ Global
 		{BE75D9FC-C73A-4FE5-9566-712AA8A17B80}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{BE75D9FC-C73A-4FE5-9566-712AA8A17B80}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{BE75D9FC-C73A-4FE5-9566-712AA8A17B80}.Release|Any CPU.Build.0 = Release|Any CPU
+		{90DB8397-62F7-4041-A69C-9B2FB2B9539D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{90DB8397-62F7-4041-A69C-9B2FB2B9539D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{90DB8397-62F7-4041-A69C-9B2FB2B9539D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{90DB8397-62F7-4041-A69C-9B2FB2B9539D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{815BEE5D-4463-4239-9D83-DBC49FF1D689}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{815BEE5D-4463-4239-9D83-DBC49FF1D689}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{815BEE5D-4463-4239-9D83-DBC49FF1D689}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{815BEE5D-4463-4239-9D83-DBC49FF1D689}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal
